@@ -1,0 +1,5 @@
+export { default as Dashboard } from './Dashboard'
+export { default as CreateProduct } from './CreateProduct'
+export { default as TrackProduct } from './TrackProduct'
+export { default as ProductDetails } from './ProductDetails'
+export { default as AdminPanel } from './AdminPanel'
